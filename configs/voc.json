@@ -1,0 +1,27 @@
+{
+  "dataset": {
+    "name": "voc",
+    "train": [
+      {
+        "annotations": "datasets/VOCdevkit/VOC2007/Annotations",
+        "image_root": "datasets/VOCdevkit/VOC2007/JPEGImages",
+        "split_file": "datasets/VOCdevkit/VOC2007/ImageSets/Main/trainval.txt"
+      },
+      {
+        "annotations": "datasets/VOCdevkit/VOC2012/Annotations",
+        "image_root": "datasets/VOCdevkit/VOC2012/JPEGImages",
+        "split_file": "datasets/VOCdevkit/VOC2012/ImageSets/Main/train.txt"
+      }
+    ],
+    "validation": {
+      "annotations": "datasets/VOCdevkit/VOC2012/Annotations",
+      "image_root": "datasets/VOCdevkit/VOC2012/JPEGImages",
+      "split_file": "datasets/VOCdevkit/VOC2012/ImageSets/Main/val.txt"
+    },
+    "test": {
+      "annotations": "datasets/VOCdevkit/VOC2007/Annotations",
+      "image_root": "datasets/VOCdevkit/VOC2007/JPEGImages",
+      "split_file": "datasets/VOCdevkit/VOC2007/ImageSets/Main/test.txt"
+    }
+  }
+}

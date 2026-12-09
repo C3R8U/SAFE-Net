@@ -1,0 +1,19 @@
+{
+  "dataset": {
+    "name": "fsod",
+    "train": {
+      "annotations": "datasets/FSOD/annotations/fsod_train.json",
+      "image_root": "datasets/FSOD/images",
+      "image_ids": "splits/fsod_train_ids.json"
+    },
+    "validation": {
+      "annotations": "datasets/FSOD/annotations/fsod_train.json",
+      "image_root": "datasets/FSOD/images",
+      "image_ids": "splits/fsod_validation_ids.json"
+    },
+    "test": {
+      "annotations": "datasets/FSOD/annotations/fsod_test.json",
+      "image_root": "datasets/FSOD/images"
+    }
+  }
+}

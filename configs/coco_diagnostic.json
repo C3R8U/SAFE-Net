@@ -1,0 +1,35 @@
+{
+  "model": {
+    "pretrained": false,
+    "rpn_pre_train": 128,
+    "rpn_post_train": 64,
+    "rpn_pre_test": 128,
+    "rpn_post_test": 64,
+    "roi_batch_size": 64
+  },
+  "solver": {
+    "image_size": [128, 192],
+    "steps": 2,
+    "query_batch_size": 1,
+    "cpu_threads": 4,
+    "deterministic": true
+  },
+  "protocol": {
+    "ways": 2,
+    "shots": [1],
+    "queries_per_class": 1,
+    "seeds": [17],
+    "test_episodes": 2
+  },
+  "benchmark": {
+    "warmup": 2,
+    "measurements": 5
+  },
+  "dataset": {
+    "name": "custom",
+    "train": {
+      "annotations": "datasets/object-detection-samples-14/COCO-2014/annotations/instances_val2014_subset.json",
+      "image_root": "datasets/object-detection-samples-14/COCO-2014/JPEGImages"
+    }
+  }
+}

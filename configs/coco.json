@@ -1,0 +1,19 @@
+{
+  "dataset": {
+    "name": "coco",
+    "train": {
+      "annotations": "datasets/COCO/annotations/instances_train2014.json",
+      "image_root": "datasets/COCO/train2014",
+      "image_ids": "splits/coco_train_ids.json"
+    },
+    "validation": {
+      "annotations": "datasets/COCO/annotations/instances_train2014.json",
+      "image_root": "datasets/COCO/train2014",
+      "image_ids": "splits/coco_validation_ids.json"
+    },
+    "test": {
+      "annotations": "datasets/COCO/annotations/instances_val2014.json",
+      "image_root": "datasets/COCO/val2014"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Use an appropriate PyTorch wheel for the selected CPU or CUDA runtime.
+torch==2.7.1
+torchvision==0.22.1
+numpy==2.2.6
+Pillow==11.2.1
+pycocotools==2.0.10
+scipy==1.15.3
